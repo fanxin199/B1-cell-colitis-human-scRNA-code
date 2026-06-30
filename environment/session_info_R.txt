@@ -1,0 +1,28 @@
+R Session Information for Breg scRNA-seq Analysis
+==================================================
+Confirmed from original analysis environment.
+
+R version: 4.4.2
+
+Package versions (confirmed from notebook outputs):
+  ggplot2:   4.0.2
+  dplyr:     1.2.0
+  tidyr:     1.3.2
+  ggpubr:    0.6.3
+  patchwork: 1.3.2
+  ggprism:   1.0.7
+
+Package versions (not logged during original analysis):
+  CellChat:  v2 (jinworks/CellChat, GitHub)
+             Install: devtools::install_github("jinworks/CellChat")
+             Note: verify compatibility with R 4.4.x before running
+  svglite:   install.packages("svglite")
+             Required for SVG output; PNG output works without it
+
+CellChat database: CellChatDB.human (bundled with CellChat v2)
+Pathway analyzed: CXCL
+
+Installation commands:
+  install.packages(c("ggplot2", "dplyr", "tidyr", "ggpubr", "patchwork", "svglite"))
+  if (!requireNamespace("devtools")) install.packages("devtools")
+  devtools::install_github("jinworks/CellChat")
